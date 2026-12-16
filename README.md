@@ -1,4 +1,4 @@
-# Sierra 3.0
+## Sierra 3.0
 
 **Describe a backend in plain English. Sierra writes it, runs it, and tells you honestly whether it works.**
 
